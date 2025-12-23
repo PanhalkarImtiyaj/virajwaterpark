@@ -1,0 +1,62 @@
+/* Professional TopBar Design */
+.top-bar {
+    background: #0f172a;
+    /* Deep professional navy */
+    color: rgba(255, 255, 255, 0.9);
+    padding: 10px 0;
+    font-size: 0.85rem;
+    overflow: hidden;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.top-bar-content {
+    display: flex;
+    justify-content: center;
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+.ticker-wrapper {
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+    mask-image: linear-gradient(to right, transparent, black 15%, black 85%, transparent);
+    -webkit-mask-image: linear-gradient(to right, transparent, black 15%, black 85%, transparent);
+}
+
+.ticker {
+    display: inline-block;
+    white-space: nowrap;
+    animation: ticker 25s linear infinite;
+    padding-left: 50%;
+    /* Adjusted for smoother loop start */
+}
+
+.ticker-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-right: 4rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.ticker-item i {
+    color: #38bdf8;
+    /* Soft blue icon */
+    font-size: 1rem;
+}
+
+@keyframes ticker {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-100%);
+    }
+}
+
+.ticker-wrapper:hover .ticker {
+    animation-play-state: paused;
+}
